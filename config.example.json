@@ -1,0 +1,12 @@
+{
+  "dll": "C:/CarSim2024.1/CarSim2024.1_Prog/Programs/solvers/carsim_64.dll",
+  "data_dir": "C:/CarSim2024.1/CarSim2024.1_Data",
+  "template": "templates/P3_D_Class_D_Class_Sedan__V00.par",
+  "road_csv": "inputs/road_flat.csv",
+  "speed_csv": "inputs/speed_20ms.csv",
+  "output_root": "runs",
+  "timestep_s": 0.0005,
+  "output_every_steps": 2,
+  "simulation_time_limit_s": 120,
+  "wall_timeout_s": 180
+}
